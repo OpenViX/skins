@@ -2400,34 +2400,34 @@
 	<screen name="tmdbTemplate2" position="fill" flags="wfNoBorder" title="TMDb - The Movie Database">
 		<panel name="tmdbTemplate1"/>
 		<widget name="data" conditional="data" position="0,0" size="0,0" font="Regular;21" /><!-- silence debug -->
-		<widget name="list" conditional="list" position="30,183" size="830,810" transparent="1" itemHeight="45" scrollbarMode="showOnDemand"/>
-		
+		<widget name="list" conditional="list" position="30,183" size="830,810" transparent="1" scrollbarMode="showOnDemand"/><!-- no itemHeight: the plugin sets the row height -->
 	</screen>
 
-	<screen name="tmdbScreen" position="fill" flags="wfNoBorder" title="TMDb - The Movie Database">
+	<screen name="TmdbScreen" position="fill" flags="wfNoBorder" title="TMDb - The Movie Database">
 		<panel name="tmdbTemplate2"/>
 	</screen>
 
-	<screen name="tmdbScreenPeople" position="fill" flags="wfNoBorder" title="TMDb - The Movie Database - Cast">
+	<screen name="TmdbScreenCast" position="fill" flags="wfNoBorder" title="TMDb - The Movie Database - Cast">
 		<panel name="tmdbTemplate2"/>
 	</screen>
 
-	<screen name="tmdbScreenPerson" position="fill" flags="wfNoBorder" title="TMDb - The Movie Database - Actor">
+	<screen name="TmdbScreenPerson" position="fill" flags="wfNoBorder" title="TMDb - The Movie Database - Actor">
 		<panel name="tmdbTemplate1"/>
 		<widget name="fulldescription" position="30,183" size="830,810" font="Regular;33" transparent="1"/>
 	</screen>
 
-	<screen name="tmdbScreenSeason" position="fill" flags="wfNoBorder" title="TMDb - The Movie Database">
+	<screen name="TmdbScreenSeason" position="fill" flags="wfNoBorder" title="TMDb - The Movie Database">
 		<panel name="PigLessTemplate"/>
 		<widget name="searchinfo" position="30,123" size="830,40" font="Regular;34" foregroundColor="selectedFG" transparent="1" />
-		<widget name="list" conditional="list" position="30,183" size="830,360" transparent="1" itemHeight="45" scrollbarMode="showOnDemand"/>
+		<widget name="list" conditional="list" position="30,183" size="830,360" transparent="1" scrollbarMode="showOnDemand"/><!-- no itemHeight: the plugin sets the row height -->
 		<widget name="data" conditional="data" position="30,585" size="830,410" font="Regular;33" />
 		<eLabel position="e-869,299" size="850,482" backgroundColor="white"/>
 		<widget name="cover" position="e-868,300" size="848,480" zPosition="100" alphatest="blend" />
+		<widget name="backdrop" conditional="backdrop" position="0,0" size="0,0" zPosition="-5" alphatest="blend"/><!-- silence debug -->
 	</screen>
 
-	<screen name="tmdbScreenMovie" position="fill" flags="wfNoBorder" title="TMDb - The Movie Database - Details">
-		<panel name="tmdbTemplate1"/> 
+	<screen name="TmdbScreenMovie" position="fill" flags="wfNoBorder" title="TMDb - The Movie Database - Details">
+		<panel name="tmdbTemplate1"/>
 		<widget name="fulldescription" position="30,183" size="830,810" transparent="1" halign="block" font="Regular;33" scrollbarMode="showOnDemand"/>
 		<ePixmap position="e-340,123" size="100,100" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/tmdb/pic/star.png" transparent="1" alphatest="blend" scale="1"/>
 		<widget name="rating" position="e-340,128" size="100,100" zPosition="2" font="Regular;27" halign="center" valign="center" foregroundColor="black" backgroundColor="#00ffba00" transparent="1"/>
@@ -2439,25 +2439,68 @@
 		<widget name="country" position="1080,350" size="450,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
 		<widget name="runtime_txt" position="915,400" size="150,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
 		<widget name="runtime" position="1080,400" size="450,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
-		<widget name="votes_txt" position="915,450" size="150,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
-		<widget name="votes" position="1080,450" size="450,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
-		<widget name="director_txt" position="915,500" size="150,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
-		<widget name="director" position="1080,500" size="450,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
-		<widget name="author_txt" position="915,550" size="150,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
-		<widget name="author" position="1080,550" size="450,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
-		<widget name="genre_txt" position="915,600" size="150,40" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
-		<widget name="genre" position="1080,600" size="450,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
-		<widget name="studio_txt" position="915,650" size="150,40" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
-		<widget name="studio" position="1080,650" size="450,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
+		<widget name="director_txt" position="915,450" size="150,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
+		<widget name="director" position="1080,450" size="450,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
+		<widget name="author_txt" position="915,500" size="150,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
+		<widget name="author" position="1080,500" size="450,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
+		<widget name="genre_txt" position="915,550" size="150,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
+		<widget name="genre" position="1080,550" size="450,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
+		<widget name="studio_txt" position="915,600" size="150,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
+		<widget name="studio" position="1080,600" size="450,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
+		<widget name="extra_txt" position="915,650" size="150,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
+		<widget name="extra" position="1080,650" size="450,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
+		<widget name="providers_txt" position="915,700" size="150,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
+		<widget name="providers" position="1080,700" size="450,40" zPosition="2" font="Regular;33" foregroundColor="#00ffffff" backgroundColor="#00303030" transparent="1"/>
 	</screen>
 
-	<screen name="tmdbTemplate" position="fill" flags="wfNoBorder" title="TMDb - The Movie Database">
+	<screen name="TmdbScreenReviews" position="fill" flags="wfNoBorder" title="TMDb - The Movie Database - Reviews">
 		<panel name="PigLessTemplate"/>
-		<widget name="data" conditional="data" position="0,0" size="0,0" font="Regular;21" /><!-- silence debug -->
 		<widget name="searchinfo" position="30,123" size="830,40" font="Regular;34" foregroundColor="selectedFG" transparent="1" />
-		<widget name="list" conditional="list" position="30,183" size="830,810" transparent="1" itemHeight="45" scrollbarMode="showOnDemand"/>
-		<eLabel position="e-341,299" size="322,482" backgroundColor="white"/>
-		<widget name="cover" position="e-340,300" size="320,480" zPosition="100" alphatest="blend" />
+		<widget name="list" position="30,183" size="830,810" transparent="1" scrollbarMode="showOnDemand"/><!-- no itemHeight: the plugin sets the row height -->
+		<widget name="cover" position="915,183" size="150,150" zPosition="100" alphatest="blend"/>
+		<widget name="author" position="1090,183" size="800,50" font="Regular;36" foregroundColor="selectedFG" transparent="1" noWrap="1"/>
+		<widget name="rating" position="1090,238" size="800,40" font="Regular;30" transparent="1" noWrap="1"/>
+		<widget name="date" position="1090,283" size="800,40" font="Regular;27" foregroundColor="grey" transparent="1" noWrap="1"/>
+		<widget name="data" position="915,353" size="975,640" font="Regular;30" transparent="1" scrollbarMode="showOnDemand"/>
+		<widget name="empty" position="915,353" size="975,640" font="Regular;33" foregroundColor="grey" halign="center" valign="center" transparent="1"/>
+		<widget name="backdrop" conditional="backdrop" position="0,0" size="0,0" zPosition="-5" alphatest="blend"/><!-- silence debug -->
+	</screen>
+
+	<screen name="TmdbScreenTrailers" position="fill" flags="wfNoBorder" title="TMDb - The Movie Database - Trailers">
+		<panel name="PigLessTemplate"/>
+		<widget name="searchinfo" position="30,123" size="830,40" font="Regular;34" foregroundColor="selectedFG" transparent="1" />
+		<widget name="list" position="30,183" size="830,810" transparent="1" scrollbarMode="showOnDemand"/><!-- no itemHeight: the plugin sets the row height -->
+		<eLabel position="914,182" size="977,1" backgroundColor="white"/>
+		<eLabel position="914,731" size="977,1" backgroundColor="white"/>
+		<eLabel position="914,183" size="1,548" backgroundColor="white"/>
+		<eLabel position="1890,183" size="1,548" backgroundColor="white"/>
+		<widget name="cover" position="915,183" size="975,548" zPosition="100" alphatest="blend"/>
+		<widget name="name" position="915,750" size="975,85" font="Regular;33" foregroundColor="selectedFG" transparent="1"/>
+		<widget name="meta" position="915,840" size="975,40" font="Regular;28" transparent="1" noWrap="1"/>
+		<widget name="data" position="915,885" size="975,108" font="Regular;27" foregroundColor="grey" transparent="1"/>
+		<widget name="backdrop" conditional="backdrop" position="0,0" size="0,0" zPosition="-5" alphatest="blend"/><!-- silence debug -->
+	</screen>
+
+	<screen name="TmdbScreenGallery" position="fill" flags="wfNoBorder" title="TMDb - The Movie Database - Images">
+		<panel name="PigLessTemplate"/>
+		<widget name="searchinfo" position="30,123" size="1860,40" font="Regular;34" foregroundColor="selectedFG" transparent="1" />
+		<widget name="cover" position="30,173" size="1860,630" zPosition="2" alphatest="blend"/>
+		<widget name="info" position="30,815" size="1860,40" font="Regular;28" halign="center" transparent="1" noWrap="1"/>
+		<!-- the current picture is always the middle one of the strip -->
+		<eLabel position="868,867" size="184,3" backgroundColor="selectedFG"/>
+		<eLabel position="868,970" size="184,3" backgroundColor="selectedFG"/>
+		<eLabel position="868,870" size="3,100" backgroundColor="selectedFG"/>
+		<eLabel position="1049,870" size="3,100" backgroundColor="selectedFG"/>
+		<widget name="thumb0" position="63,870" size="178,100" zPosition="2" alphatest="blend"/>
+		<widget name="thumb1" position="265,870" size="178,100" zPosition="2" alphatest="blend"/>
+		<widget name="thumb2" position="467,870" size="178,100" zPosition="2" alphatest="blend"/>
+		<widget name="thumb3" position="669,870" size="178,100" zPosition="2" alphatest="blend"/>
+		<widget name="thumb4" position="871,870" size="178,100" zPosition="2" alphatest="blend"/>
+		<widget name="thumb5" position="1073,870" size="178,100" zPosition="2" alphatest="blend"/>
+		<widget name="thumb6" position="1275,870" size="178,100" zPosition="2" alphatest="blend"/>
+		<widget name="thumb7" position="1477,870" size="178,100" zPosition="2" alphatest="blend"/>
+		<widget name="thumb8" position="1679,870" size="178,100" zPosition="2" alphatest="blend"/>
+		<widget name="backdrop" conditional="backdrop" position="0,0" size="0,0" zPosition="-5" alphatest="blend"/><!-- silence debug -->
 	</screen>
 
 	<!-- RemoteControlSelection -->
