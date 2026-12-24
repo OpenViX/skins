@@ -1753,6 +1753,135 @@
 	<screen name="IMDbSetup" position="fill" flags="wfNoBorder">
 		<panel name="SetupPanelPIG"/>
 	</screen>
+	<screen name="IMDbText" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<widget name="text" position="30,123" size="1860,855" font="Regular;33" transparent="1"/>
+		<widget name="statusbar" position="30,982" size="1860,36" font="Regular;27" foregroundColor="grey" halign="right" valign="center" transparent="1"/>
+	</screen>
+	<screen name="IMDbPerson" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<eLabel position="29,122" size="302,452" backgroundColor="white"/>
+		<widget name="photo" position="30,123" size="300,450" zPosition="2" alphatest="blend"/>
+		<widget name="name" position="360,123" size="1530,55" font="Regular;40" foregroundColor="selectedFG" valign="center" transparent="1" noWrap="1"/>
+		<widget name="details" position="360,183" size="1530,80" font="Regular;30" foregroundColor="grey" transparent="1"/>
+		<widget name="bio" position="360,273" size="1530,300" font="Regular;30" transparent="1"/>
+		<widget name="knownlabel" position="30,590" size="1860,45" font="Regular;34" foregroundColor="selectedFG" valign="center" transparent="1"/>
+		<widget name="list" position="30,640" size="1860,315" font="Regular;30" itemHeight="45" scrollbarMode="showOnDemand" transparent="1"/>
+		<widget name="statusbar" position="30,982" size="1860,36" font="Regular;27" foregroundColor="grey" halign="right" valign="center" transparent="1"/>
+	</screen>
+	<screen name="IMDbEpisodes" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<widget name="season" position="30,123" size="1860,55" font="Regular;40" foregroundColor="selectedFG" halign="center" valign="center" transparent="1"/>
+		<widget name="list" position="30,188" size="1860,540" font="Regular;32" itemHeight="45" scrollbarMode="showOnDemand" transparent="1"/>
+		<widget name="plot" position="30,743" size="1860,235" font="Regular;30" transparent="1"/>
+		<widget name="statusbar" position="30,982" size="1860,36" font="Regular;27" foregroundColor="grey" halign="right" valign="center" transparent="1"/>
+	</screen>
+	<screen name="IMDbChart" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<widget name="list" position="30,123" size="1860,855" font="Regular;32" itemHeight="45" scrollbarMode="showOnDemand" transparent="1"/>
+		<widget name="statusbar" position="30,982" size="1860,36" font="Regular;27" foregroundColor="grey" halign="right" valign="center" transparent="1"/>
+	</screen>
+	<screen name="IMDbImageGallery" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<!-- 3 x 2 cells as the plugin creates them: sel = frame of the selected picture -->
+		<widget name="sel0" position="30,123" size="610,420" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb0" position="34,127" size="602,412" zPosition="2" alphatest="blend"/>
+		<widget name="sel1" position="655,123" size="610,420" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb1" position="659,127" size="602,412" zPosition="2" alphatest="blend"/>
+		<widget name="sel2" position="1280,123" size="610,420" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb2" position="1284,127" size="602,412" zPosition="2" alphatest="blend"/>
+		<widget name="sel3" position="30,558" size="610,420" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb3" position="34,562" size="602,412" zPosition="2" alphatest="blend"/>
+		<widget name="sel4" position="655,558" size="610,420" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb4" position="659,562" size="602,412" zPosition="2" alphatest="blend"/>
+		<widget name="sel5" position="1280,558" size="610,420" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb5" position="1284,562" size="602,412" zPosition="2" alphatest="blend"/>
+		<widget name="empty" position="30,500" size="1860,80" font="Regular;36" foregroundColor="grey" halign="center" valign="center" transparent="1" zPosition="3"/>
+		<widget name="statusbar" position="30,982" size="1860,36" font="Regular;27" foregroundColor="grey" halign="right" valign="center" transparent="1"/>
+	</screen>
+	<screen name="IMDbImageViewer" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<widget name="image" position="30,123" size="1860,855" zPosition="2" alphatest="blend"/>
+		<widget name="statusbar" position="30,982" size="1860,36" font="Regular;27" foregroundColor="grey" halign="right" valign="center" transparent="1"/>
+	</screen>
+	<screen name="IMDbVideoGallery" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<!-- 3 x 2 cells as the plugin creates them: sel = frame of the selected video -->
+		<widget name="sel0" position="30,123" size="610,360" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb0" position="34,127" size="602,352" zPosition="2" alphatest="blend"/>
+		<widget name="caption0" position="30,489" size="610,45" font="Regular;30" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel1" position="655,123" size="610,360" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb1" position="659,127" size="602,352" zPosition="2" alphatest="blend"/>
+		<widget name="caption1" position="655,489" size="610,45" font="Regular;30" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel2" position="1280,123" size="610,360" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb2" position="1284,127" size="602,352" zPosition="2" alphatest="blend"/>
+		<widget name="caption2" position="1280,489" size="610,45" font="Regular;30" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel3" position="30,558" size="610,360" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb3" position="34,562" size="602,352" zPosition="2" alphatest="blend"/>
+		<widget name="caption3" position="30,924" size="610,45" font="Regular;30" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel4" position="655,558" size="610,360" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb4" position="659,562" size="602,352" zPosition="2" alphatest="blend"/>
+		<widget name="caption4" position="655,924" size="610,45" font="Regular;30" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel5" position="1280,558" size="610,360" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb5" position="1284,562" size="602,352" zPosition="2" alphatest="blend"/>
+		<widget name="caption5" position="1280,924" size="610,45" font="Regular;30" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="empty" position="30,500" size="1860,80" font="Regular;36" foregroundColor="grey" halign="center" valign="center" transparent="1" zPosition="3"/>
+		<widget name="statusbar" position="30,982" size="1860,36" font="Regular;27" foregroundColor="grey" halign="right" valign="center" transparent="1"/>
+	</screen>
+	<screen name="IMDbCastGrid" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<!-- 6 x 2 cells as the plugin creates them: sel = frame of the selected photo -->
+		<widget name="sel0" position="30,123" size="300,320" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb0" position="34,127" size="292,312" zPosition="2" alphatest="blend"/>
+		<widget name="caption0" position="30,449" size="300,38" font="Regular;28" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sub0" position="30,489" size="300,34" font="Regular;24" foregroundColor="grey" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel1" position="342,123" size="300,320" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb1" position="346,127" size="292,312" zPosition="2" alphatest="blend"/>
+		<widget name="caption1" position="342,449" size="300,38" font="Regular;28" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sub1" position="342,489" size="300,34" font="Regular;24" foregroundColor="grey" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel2" position="654,123" size="300,320" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb2" position="658,127" size="292,312" zPosition="2" alphatest="blend"/>
+		<widget name="caption2" position="654,449" size="300,38" font="Regular;28" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sub2" position="654,489" size="300,34" font="Regular;24" foregroundColor="grey" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel3" position="966,123" size="300,320" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb3" position="970,127" size="292,312" zPosition="2" alphatest="blend"/>
+		<widget name="caption3" position="966,449" size="300,38" font="Regular;28" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sub3" position="966,489" size="300,34" font="Regular;24" foregroundColor="grey" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel4" position="1278,123" size="300,320" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb4" position="1282,127" size="292,312" zPosition="2" alphatest="blend"/>
+		<widget name="caption4" position="1278,449" size="300,38" font="Regular;28" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sub4" position="1278,489" size="300,34" font="Regular;24" foregroundColor="grey" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel5" position="1590,123" size="300,320" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb5" position="1594,127" size="292,312" zPosition="2" alphatest="blend"/>
+		<widget name="caption5" position="1590,449" size="300,38" font="Regular;28" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sub5" position="1590,489" size="300,34" font="Regular;24" foregroundColor="grey" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel6" position="30,558" size="300,320" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb6" position="34,562" size="292,312" zPosition="2" alphatest="blend"/>
+		<widget name="caption6" position="30,884" size="300,38" font="Regular;28" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sub6" position="30,924" size="300,34" font="Regular;24" foregroundColor="grey" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel7" position="342,558" size="300,320" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb7" position="346,562" size="292,312" zPosition="2" alphatest="blend"/>
+		<widget name="caption7" position="342,884" size="300,38" font="Regular;28" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sub7" position="342,924" size="300,34" font="Regular;24" foregroundColor="grey" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel8" position="654,558" size="300,320" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb8" position="658,562" size="292,312" zPosition="2" alphatest="blend"/>
+		<widget name="caption8" position="654,884" size="300,38" font="Regular;28" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sub8" position="654,924" size="300,34" font="Regular;24" foregroundColor="grey" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel9" position="966,558" size="300,320" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb9" position="970,562" size="292,312" zPosition="2" alphatest="blend"/>
+		<widget name="caption9" position="966,884" size="300,38" font="Regular;28" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sub9" position="966,924" size="300,34" font="Regular;24" foregroundColor="grey" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel10" position="1278,558" size="300,320" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb10" position="1282,562" size="292,312" zPosition="2" alphatest="blend"/>
+		<widget name="caption10" position="1278,884" size="300,38" font="Regular;28" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sub10" position="1278,924" size="300,34" font="Regular;24" foregroundColor="grey" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sel11" position="1590,558" size="300,320" backgroundColor="selectedFG" zPosition="1"/>
+		<widget name="thumb11" position="1594,562" size="292,312" zPosition="2" alphatest="blend"/>
+		<widget name="caption11" position="1590,884" size="300,38" font="Regular;28" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="sub11" position="1590,924" size="300,34" font="Regular;24" foregroundColor="grey" halign="center" valign="center" transparent="1" noWrap="1"/>
+		<widget name="empty" position="30,500" size="1860,80" font="Regular;36" foregroundColor="grey" halign="center" valign="center" transparent="1" zPosition="3"/>
+		<widget name="statusbar" position="30,982" size="1860,36" font="Regular;27" foregroundColor="grey" halign="right" valign="center" transparent="1"/>
+	</screen>
 
 	<!-- ## WikiPedia# -->
 	<screen name="searchWikipedia" position="fill" flags="wfNoBorder">
