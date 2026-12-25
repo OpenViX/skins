@@ -4,7 +4,7 @@
 	<!--  This skin is a Freeware. Everyone can modify and use it in other images.  -->
 	<!--  BUT DO NOT REMOVE OR CHANGE THIS HEADER !!!  -->
 	<!--  Do whatever you want with this skin, but don't tell it's yours, or your idea!  -->
-	<!--  Modified by Orlandox 23.12.2026 -->
+	<!--  Modified by Orlandox 25.12.2026 -->
 
 	<!--  ## Head ##  -->
 
@@ -794,7 +794,7 @@
 		<widget name="AboutScrollLabel" position="750,232" size="1050,693" font="youvix-r;28" foregroundColor="white" backgroundColor="menubackground2" transparent="1" zPosition="1" split="1" dividechar=":" colposition="0" />
 		<eLabel conditional="lab3" text="Teeman YouViX-Blue-Mod ylläpito" position="75,550" size="600,40" font="youvix-b;32" foregroundColor="lightcolour" backgroundColor="menubackground2" halign="center" zPosition="1"/>
 		<eLabel conditional="lab3" text="YouViX-Blue-Mod skin maintenance" position="75,590" size="600,40" font="youvix-b;32" foregroundColor="lightcolour" backgroundColor="menubackground2" halign="center" zPosition="1"/>
-		<eLabel conditional="lab3" text="--- 23.12.2026 Orlandox ---" position="75,630" size="600,40" font="youvix-r;32" foregroundColor="yellow" backgroundColor="menubackground2" halign="center" zPosition="1"/>
+		<eLabel conditional="lab3" text="--- 25.12.2026 Orlandox ---" position="75,630" size="600,40" font="youvix-r;32" foregroundColor="yellow" backgroundColor="menubackground2" halign="center" zPosition="1"/>
 		<ePixmap position="110,700" size="500,200" pixmap="logos/YouViX-Blue-Mod.png" alphatest="blend" zPosition="1"/>
 	</screen>
 	<screen name="SystemNetworkInfo" position="fill" flags="wfNoBorder" backgroundColor="transparent">
@@ -2137,20 +2137,163 @@
 		<panel name="MenuListWidget" />
 	</screen>
 
-	<!-- ## IMDB ## -->
-	<screen name="IMDB" position="fill" flags="wfNoBorder" backgroundColor="transparent" title="Internet Movie Database Details Plugin">>
+	<!-- ## IMDB v1.5 YouViX ## -->
+	<screen name="IMDB" position="fill" flags="wfNoBorder" backgroundColor="transparent" title="Internet Movie Database Details Plugin">
 		<panel name="BigMenuPanel" />
 		<panel name="MenuMyIMDBText" />
 		<widget name="titellabel" position="680,150" size="1160,40" font="youvix-b;34" foregroundColor="yellow" backgroundColor="menubackground" halign="center" transparent="1" zPosition="1" />
-		<widget name="statusbar" position="80,477" size="590,450" font="youvix-r;26" foregroundColor="white" backgroundColor="menubackground" halign="center" transparent="1" zPosition="1" />
+		<widget name="statusbar" position="80,477" size="590,450" font="youvix-r;26" foregroundColor="white" backgroundColor="menubackground2" halign="center" transparent="1" zPosition="1" />
 		<widget name="menu" position="680,260" size="1160,650" font="youvix-r;28" itemHeight="38" foregroundColor="white" backgroundColor="menubackground" scrollbarMode="showOnDemand" transparent="1" zPosition="1" />
 		<widget name="castlabel" position="680,528" size="1160,400" font="youvix-r;28" foregroundColor="white" backgroundColor="menubackground" transparent="1" />
 		<widget name="extralabel" position="680,247" size="1160,680" font="youvix-r;28" foregroundColor="white" backgroundColor="menubackground" transparent="1" />	
 		<widget name="detailslabel" position="880,220" size="960,340" font="youvix-r;28" foregroundColor="lightgrey" backgroundColor="menubackground" valign="center" transparent="1" />
 		<widget name="starsbg" pixmap="imdb/starsbar_empty.png" position="1100,455" size="315,32" zPosition="2" alphatest="blend"/>
 		<widget name="stars" pixmap="imdb/starsbar_filled.png" position="1100,455" size="315,32" zPosition="3" transparent="1" />
-		<widget name="ratinglabel" position="1120,495" size="260,32" halign="center" font="youvix-r;28" foregroundColor="white" backgroundColor="menubackground" transparent="1" />
+		<widget name="ratinglabel" position="1100,495" size="315,32" halign="center" font="youvix-r;28" foregroundColor="white" backgroundColor="menubackground" transparent="1" />
 		<widget name="poster" position="680,218" size="190,281" alphatest="blend" />
+		<!-- IMDb v1.5 compatibility -->
+		<widget name="backdrop" position="0,0" size="1,1" alphatest="on" />
+		<widget name="infoline" position="0,0" size="1,1" font="youvix-r;1" transparent="1" />
+		<widget name="ring" position="0,0" size="1,1" />
+		<widget name="ringtext" position="0,0" size="1,1" font="youvix-r;1" transparent="1" />
+		<widget name="tagline" position="0,0" size="1,1" font="youvix-r;1" transparent="1" />
+		<widget name="plotlabel" position="0,0" size="1,1" font="youvix-r;1" transparent="1" />
+		<widget name="resultsheader" position="0,0" size="1,1" font="youvix-r;1" transparent="1" />
+		<widget name="castbar" position="0,0" size="1,1" font="youvix-r;1" transparent="1" />
+	</screen>
+	<screen name="IMDbText" position="fill" flags="wfNoBorder" backgroundColor="transparent">
+		<panel name="BigMenuPanel" />
+		<panel name="MenuMyIMDBText" />
+		<widget name="text" position="680,150" size="1160,765" font="youvix-r;30" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="2" />
+		<widget name="statusbar" position="80,665" size="590,120" font="youvix-r;26" foregroundColor="white" backgroundColor="menubackground2" halign="center" transparent="1" zPosition="1" />
+	</screen>
+	<screen name="IMDbPerson" position="fill" flags="wfNoBorder" backgroundColor="transparent">
+		<panel name="BigMenuPanel" />
+		<panel name="MenuMyIMDBText" />
+		<widget name="name" position="680,160" size="1160,60" font="youvix-b;38" foregroundColor="yellow" backgroundColor="menubackground" transparent="1" zPosition="2" />
+		<widget name="photo" position="240,520" size="270,405" alphatest="on" zPosition="2" />
+		<widget name="details" position="680,225" size="1160,100" font="youvix-r;28" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="2" />
+		<widget name="bio" position="680,335" size="1160,230" font="youvix-r;28" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="2" />
+		<widget name="knownlabel" position="680,580" size="1160,44" font="youvix-b;32" foregroundColor="yellow" backgroundColor="menubackground" transparent="1" zPosition="2" />
+		<widget name="list" position="680,625" size="1160,304" font="youvix-r;27" itemHeight="38" foregroundColor="white" foregroundColorSelected="white" backgroundColor="menubackground" backgroundColorSelected="lightcolour" scrollbarMode="showOnDemand" transparent="1" zPosition="2" />
+		<widget name="statusbar" position="80,480" size="590,120" font="youvix-r;26" foregroundColor="white" backgroundColor="menubackground2" halign="center" transparent="1" zPosition="1" />
+	</screen>
+	<screen name="IMDbEpisodes" position="fill" flags="wfNoBorder" backgroundColor="transparent">
+		<panel name="BigMenuPanel" />
+		<panel name="MenuMyIMDBText" />
+		<widget name="season" position="680,150" size="1160,60" font="youvix-b;38" foregroundColor="yellow" backgroundColor="menubackground" halign="center" valign="center" transparent="1" zPosition="2" />
+		<widget name="list" position="680,230" size="1160,430" font="youvix-r;28" itemHeight="50" foregroundColor="white" foregroundColorSelected="white" backgroundColor="menubackground" 
+			backgroundColorSelected="#353535" scrollbarMode="showOnDemand" transparent="1" zPosition="2" />
+		<widget name="plot" position="680,685" size="1160,240" font="youvix-r;28" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="2" />
+		<widget name="statusbar" position="80,665" size="590,120" font="youvix-r;26" foregroundColor="white" backgroundColor="menubackground2" halign="center" transparent="1" zPosition="1" />
+	</screen>
+	<screen name="IMDbChart" position="fill" flags="wfNoBorder" backgroundColor="transparent">
+		<panel name="BigMenuPanel" />
+		<panel name="MenuMyIMDBText" />
+		<widget name="list" position="680,160" size="1160,765" font="youvix-r;28" itemHeight="38" foregroundColor="white" foregroundColorSelected="white" backgroundColor="menubackground" backgroundColorSelected="lightcolour" scrollbarMode="showOnDemand" transparent="1" zPosition="2" />
+		<widget name="statusbar" position="80,665" size="590,120" font="youvix-r;26" foregroundColor="white" backgroundColor="menubackground2" halign="center" transparent="1" zPosition="1" />
+	</screen>
+	<screen name="IMDbImageGallery" position="fill" flags="wfNoBorder" backgroundColor="transparent">
+		<panel name="BigMenuPanel" />
+		<panel name="MenuMyIMDBText" />
+		<widget name="sel0" position="680,170" size="375,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb0" position="690,180" size="355,330" alphatest="on" zPosition="2" />
+		<widget name="sel1" position="1070,170" size="375,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb1" position="1080,180" size="355,330" alphatest="on" zPosition="2" />
+		<widget name="sel2" position="1460,170" size="375,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb2" position="1470,180" size="355,330" alphatest="on" zPosition="2" />
+		<widget name="sel3" position="680,540" size="375,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb3" position="690,550" size="355,330" alphatest="on" zPosition="2" />
+		<widget name="sel4" position="1070,540" size="375,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb4" position="1080,550" size="355,330" alphatest="on" zPosition="2" />
+		<widget name="sel5" position="1460,540" size="375,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb5" position="1470,550" size="355,330" alphatest="on" zPosition="2" />
+		<widget name="empty" position="680,430" size="1160,80" font="youvix-r;32" halign="center" valign="center" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="statusbar" position="80,665" size="590,120" font="youvix-r;26" foregroundColor="white" backgroundColor="menubackground2" halign="center" transparent="1" zPosition="1" />
+	</screen>
+	<screen name="IMDbImageViewer" position="fill" flags="wfNoBorder" backgroundColor="transparent">
+		<panel name="BigMenuPanel" />
+		<panel name="MenuMyIMDBText" />
+		<widget name="image" position="680,150" size="1160,765" alphatest="on" zPosition="2" />
+		<widget name="statusbar" position="80,665" size="590,120" font="youvix-r;26" foregroundColor="white" backgroundColor="menubackground2" halign="center" transparent="1" zPosition="1" />
+	</screen>
+	<screen name="IMDbVideoGallery" position="fill" flags="wfNoBorder" backgroundColor="transparent">
+		<panel name="BigMenuPanel" />
+		<panel name="MenuMyIMDBText" />
+		<widget name="sel0" position="680,170" size="375,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb0" position="690,180" size="355,270" alphatest="on" zPosition="2" />
+		<widget name="caption0" position="685,455" size="365,55" font="youvix-r;25" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel1" position="1070,170" size="375,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb1" position="1080,180" size="355,270" alphatest="on" zPosition="2" />
+		<widget name="caption1" position="1075,455" size="365,55" font="youvix-r;25" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel2" position="1460,170" size="375,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb2" position="1470,180" size="355,270" alphatest="on" zPosition="2" />
+		<widget name="caption2" position="1465,455" size="365,55" font="youvix-r;25" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel3" position="680,540" size="375,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb3" position="690,550" size="355,270" alphatest="on" zPosition="2" />
+		<widget name="caption3" position="685,825" size="365,55" font="youvix-r;25" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel4" position="1070,540" size="375,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb4" position="1080,550" size="355,270" alphatest="on" zPosition="2" />
+		<widget name="caption4" position="1075,825" size="365,55" font="youvix-r;25" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel5" position="1460,540" size="375,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb5" position="1470,550" size="355,270" alphatest="on" zPosition="2" />
+		<widget name="caption5" position="1465,825" size="365,55" font="youvix-r;25" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="empty" position="680,430" size="1160,80" font="youvix-r;32" halign="center" valign="center" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="statusbar" position="80,665" size="590,120" font="youvix-r;26" foregroundColor="white" backgroundColor="menubackground2" halign="center" transparent="1" zPosition="1" />
+	</screen>
+	<screen name="IMDbCastGrid" position="fill" flags="wfNoBorder" backgroundColor="transparent">
+		<panel name="BigMenuPanel" />
+		<panel name="MenuMyIMDBText" />
+		<widget name="sel0" position="680,170" size="185,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb0" position="690,180" size="165,245" alphatest="on" zPosition="2" />
+		<widget name="caption0" position="685,430" size="175,50" font="youvix-r;22" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sub0" position="685,485" size="175,30" font="youvix-r;19" halign="center" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel1" position="875,170" size="185,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb1" position="885,180" size="165,245" alphatest="on" zPosition="2" />
+		<widget name="caption1" position="880,430" size="175,50" font="youvix-r;22" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sub1" position="880,485" size="175,30" font="youvix-r;19" halign="center" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel2" position="1070,170" size="185,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb2" position="1080,180" size="165,245" alphatest="on" zPosition="2" />
+		<widget name="caption2" position="1075,430" size="175,50" font="youvix-r;22" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sub2" position="1075,485" size="175,30" font="youvix-r;19" halign="center" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel3" position="1265,170" size="185,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb3" position="1275,180" size="165,245" alphatest="on" zPosition="2" />
+		<widget name="caption3" position="1270,430" size="175,50" font="youvix-r;22" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sub3" position="1270,485" size="175,30" font="youvix-r;19" halign="center" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel4" position="1460,170" size="185,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb4" position="1470,180" size="165,245" alphatest="on" zPosition="2" />
+		<widget name="caption4" position="1465,430" size="175,50" font="youvix-r;22" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sub4" position="1465,485" size="175,30" font="youvix-r;19" halign="center" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel5" position="1655,170" size="185,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb5" position="1665,180" size="165,245" alphatest="on" zPosition="2" />
+		<widget name="caption5" position="1660,430" size="175,50" font="youvix-r;22" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sub5" position="1660,485" size="175,30" font="youvix-r;19" halign="center" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel6" position="680,540" size="185,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb6" position="690,550" size="165,245" alphatest="on" zPosition="2" />
+		<widget name="caption6" position="685,800" size="175,50" font="youvix-r;22" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sub6" position="685,855" size="175,30" font="youvix-r;19" halign="center" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel7" position="875,540" size="185,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb7" position="885,550" size="165,245" alphatest="on" zPosition="2" />
+		<widget name="caption7" position="880,800" size="175,50" font="youvix-r;22" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sub7" position="880,855" size="175,30" font="youvix-r;19" halign="center" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel8" position="1070,540" size="185,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb8" position="1080,550" size="165,245" alphatest="on" zPosition="2" />
+		<widget name="caption8" position="1075,800" size="175,50" font="youvix-r;22" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sub8" position="1075,855" size="175,30" font="youvix-r;19" halign="center" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel9" position="1265,540" size="185,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb9" position="1275,550" size="165,245" alphatest="on" zPosition="2" />
+		<widget name="caption9" position="1270,800" size="175,50" font="youvix-r;22" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sub9" position="1270,855" size="175,30" font="youvix-r;19" halign="center" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel10" position="1460,540" size="185,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb10" position="1470,550" size="165,245" alphatest="on" zPosition="2" />
+		<widget name="caption10" position="1465,800" size="175,50" font="youvix-r;22" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sub10" position="1465,855" size="175,30" font="youvix-r;19" halign="center" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sel11" position="1655,540" size="185,350" backgroundColor="lightcolour" zPosition="1" />
+		<widget name="thumb11" position="1665,550" size="165,245" alphatest="on" zPosition="2" />
+		<widget name="caption11" position="1660,800" size="175,50" font="youvix-r;22" halign="center" valign="center" foregroundColor="white" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="sub11" position="1660,855" size="175,30" font="youvix-r;19" halign="center" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="empty" position="680,430" size="1160,80" font="youvix-r;32" halign="center" valign="center" foregroundColor="lightgrey" backgroundColor="menubackground" transparent="1" zPosition="3" />
+		<widget name="statusbar" position="80,665" size="590,120" font="youvix-r;26" foregroundColor="white" backgroundColor="menubackground2" halign="center" transparent="1" zPosition="1" />
 	</screen>
 
 	<!-- ## Input Box ## -->
